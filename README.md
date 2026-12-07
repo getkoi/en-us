@@ -32,12 +32,12 @@ For voice matching, provide a writing sample. For file editing, name the file an
 ## Writing defaults
 
 - Put the answer first. Cut repeated context, empty framing, and generic closings.
-- Prefer familiar words, concrete verbs, and consistent terms. Review sentences over 25 words.
+- Prefer familiar words, concrete verbs, and consistent terms. Keep sentences under 25 words and connect them so the text reads in one pass.
 - Preserve facts, conditions, uncertainty, requirement strength, and necessary detail.
 - Use American spelling and consistent editorial conventions. Keep natural contractions and the author's voice.
 - Use bullets, numbered lists, or a small diagram when they make the explanation easier to follow.
 
-Sentence lengths are flexible targets. A longer explanation is welcome when it prevents a misunderstanding. The skill preserves code, commands, paths, identifiers, frontmatter, data, and link destinations during prose edits.
+Short sentences serve the reading flow, so the skill joins choppy fragments with plain connectives as readily as it splits long sentences. A longer explanation is welcome when it prevents a misunderstanding. The skill preserves code, commands, paths, identifiers, frontmatter, data, and link destinations during prose edits.
 
 ## Example
 
@@ -80,11 +80,13 @@ For a persistent local marketplace installation, run these commands inside Claud
 
 - [`skills/en-us/SKILL.md`](skills/en-us/SKILL.md): core instructions and final review checklist.
 - [`skills/en-us/agents/openai.yaml`](skills/en-us/agents/openai.yaml): presentation and explicit-invocation policy.
-- [`plain-english.md`](skills/en-us/references/plain-english.md): technical clarity, conditions, procedures, and diagrams.
+- [`plain-english.md`](skills/en-us/references/plain-english.md): technical clarity, reading flow, conditions, procedures, and diagrams.
+- [`conversation.md`](skills/en-us/references/conversation.md): chat replies, progress reports, errors, and options.
 - [`us-style.md`](skills/en-us/references/us-style.md): US conventions and house choices.
 - [`patterns.md`](skills/en-us/references/patterns.md): editing patterns with original examples.
 - [`examples.md`](skills/en-us/references/examples.md): worked rewrites and preservation checks.
 - [`plugin.json`](plugin.json), [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json), [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json), and [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json): plugin packaging.
+- [`scripts/check.py`](scripts/check.py): manifest, version, and link checks that run in CI.
 
 ## Sources and editorial choices
 
@@ -92,7 +94,7 @@ For a persistent local marketplace installation, run these commands inside Claud
 - [The Chicago Manual of Style](https://www.chicagomanualofstyle.org/home.html): selected US-English editorial conventions.
 - [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing): patterns of formulaic prose.
 
-EN-US is a practical house style. It uses STE-inspired principles without reproducing the official dictionary or certifying compliance. Sentence-case headings, small-number styling, flexible length targets, and final-only output are its own choices. References distinguish those choices from the source conventions.
+EN-US is a practical house style. It uses STE-inspired principles without reproducing the official dictionary or certifying compliance. Sentence-case headings, small-number styling, the reading-flow rules, and final-only output are its own choices. References distinguish those choices from the source conventions.
 
 ## License
 

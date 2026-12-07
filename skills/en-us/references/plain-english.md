@@ -1,6 +1,6 @@
 # Plain English for technical work
 
-Consult this reference when a shorter sentence could change a condition, instruction, or technical claim. These are practical adaptations of Simplified Technical English (STE).
+Consult this reference when a shorter sentence could change a condition, instruction, or technical claim, or when a rewrite reads as choppy. These are practical adaptations of Simplified Technical English (STE).
 
 ## Choose the clearest familiar word
 
@@ -44,7 +44,7 @@ Before:
 > It is possible that the worker has stopped, but the log has not yet been checked.
 
 After:
-> The worker may have stopped. The log has not been checked yet.
+> The worker may have stopped, but the log has not been checked yet.
 
 The rewrite keeps both the uncertain failure and the incomplete check. "The worker stopped" would claim more than the source supports.
 
@@ -76,6 +76,44 @@ After, for a general reader:
 > Repeating a payment request with the same key does not create another charge. This behavior is called idempotency.
 
 The explanation is longer because it supplies the meaning of the term. Keep the condition "with the same key." For an expert audience, the technical version may be sufficient.
+
+## Keep the reading flow
+
+Join by cause. Before:
+
+> The test failed. The token had expired. The server returned 401.
+
+After:
+
+> The test failed because the token had expired, so the server returned 401.
+
+Known before new. Before:
+
+> The queue receives orders. A worker processes each order. The result goes to the database.
+
+After:
+
+> The queue receives orders, and a worker processes each one. The result of that processing goes to the database.
+
+The second sentence starts with what the first one just introduced.
+
+Use a colon to announce the explanation. Before:
+
+> The deploy has one rule. It only runs when the tests pass.
+
+After:
+
+> The deploy has one rule: it only runs when the tests pass.
+
+Split a long sentence where the topic changes. Before:
+
+> The service reads the configuration file at startup and validates each field, and if a required field is missing it exits with an error, but optional fields get a default value that can be changed later in the settings page.
+
+After:
+
+> At startup, the service reads the configuration file and validates each field. If a required field is missing, it exits with an error. Optional fields get a default value, which can be changed later in the settings page.
+
+The condition stays in the sentence with its consequence. The period falls at the shift from required fields to optional ones.
 
 ## Use a diagram for a branch
 

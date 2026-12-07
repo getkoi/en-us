@@ -1,6 +1,6 @@
 {
   "name": "en-us",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Writes and edits concise, natural US English while preserving meaning and voice.",
   "author": {
     "name": "matheusps",
@@ -19,7 +19,7 @@
   "interface": {
     "displayName": "EN-US",
     "shortDescription": "Clear, concise, natural writing in US English.",
-    "longDescription": "Writes and revises US English with plain words, short sentences, and the main point first. Removes filler while preserving facts, conditions, uncertainty, and the author's voice.",
+    "longDescription": "Writes and revises US English with plain words, well-connected sentences, and the main point first. Removes filler while preserving facts, conditions, uncertainty, and the author's voice.",
     "developerName": "matheusps",
     "category": "Writing",
     "capabilities": [

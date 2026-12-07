@@ -26,9 +26,9 @@ Distinguish forms by function: "log in" is a verb; "login" is a noun or modifier
 - Use backticks for exact strings, commands, paths, and identifiers. Surrounding punctuation stays outside: Enter `ready`, then press Enter.
 - Keep straight or curly quotation marks consistent with the medium. Straight quotes suit code-oriented text. Curly quotes are appropriate in typeset prose and are not evidence of AI writing.
 
-Prefer a period when clauses can stand as separate sentences. Keep a semicolon when it usefully connects closely related clauses or separates complex list items. Use a dash for an intentional interruption, not as the default connection between ideas.
+Choose the mark by the relation between clauses: a comma with a connective for one idea, a colon for an explanation, and a period for a change of topic. In generated prose, a semicolon separates complex list items that already contain commas, and a dash marks only an intentional interruption. Keep an author's deliberate semicolons and dashes when matching a sample.
 
-Avoid making a grammatical sentence choppy just to remove punctuation. Preserve an author's deliberate punctuation when matching a sample.
+Join two short sentences with a connective rather than splitting a grammatical sentence just to remove punctuation.
 
 ## Hyphens and compounds
 
