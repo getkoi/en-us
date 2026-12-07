@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "en-us",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Writes and edits concise, natural US English while preserving meaning and voice.",
   "author": {
     "name": "matheusps",

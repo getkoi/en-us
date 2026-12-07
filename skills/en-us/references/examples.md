@@ -32,9 +32,9 @@ Before:
 > The upload may have failed. An interrupted connection could be the cause. It is important to check the log before retrying.
 
 After:
-> The upload may have failed. An interrupted connection could be the cause. Check the log before retrying.
+> The upload may have failed, possibly because the connection was interrupted. Check the log before retrying.
 
-Check: the rewrite does not assert a failure or a confirmed cause. It retains the log check before the retry.
+Check: the rewrite keeps both the failure and its cause uncertain, and it keeps the log check before the retry. The cause joins the claim it explains instead of standing as its own sentence.
 
 ## 4. US localization
 
@@ -157,4 +157,4 @@ Check: bullets make the requirements easy to scan. The list preserves every requ
 
 Check a rewrite against its source for meaning, not just word count. Verify each number, condition, qualification, attribution, and ordered action. Compare code and other protected content literally.
 
-Then read for natural rhythm and remove anything that adds no useful information. Prefer the shorter version when both communicate equally well. Keep additional words when they prevent a misunderstanding.
+Then read each paragraph straight through for flow, and remove anything that adds no useful information. Prefer the shorter version when both communicate equally well. Keep additional words when they prevent a misunderstanding.
